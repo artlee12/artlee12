@@ -107,8 +107,8 @@
     <g class="scan" style="--travel:519px"><rect x="30" y="360" width="23" height="4" fill="#dcf7e4" /><rect x="47" y="360" width="6" height="4" fill="#45e36a" /></g>
     <rect x="30" y="460" width="13" height="2" fill="#dce4dd" />
     <rect x="47" y="460" width="14" height="2" fill="#dce4dd" />
-    <rect x="65" y="460" width="13" height="2" fill="#dce4dd" />
-    <g class="bar" style="--delay:0.28s"><title>28.11: 1</title><rect x="82" y="362" width="14" height="100" fill="#6434ef" /><rect x="83" y="362" width="12" height="2" fill="#c8b7fc" /></g>
+    <g class="bar" style="--delay:0.24s"><title>28.11: 1</title><rect x="65" y="362" width="13" height="100" fill="#6434ef" /><rect x="66" y="362" width="11" height="2" fill="#c8b7fc" /></g>
+    <rect x="82" y="460" width="14" height="2" fill="#dce4dd" />
     <rect x="100" y="460" width="13" height="2" fill="#dce4dd" />
     <rect x="117" y="460" width="14" height="2" fill="#dce4dd" />
     <rect x="135" y="460" width="13" height="2" fill="#dce4dd" />
@@ -136,10 +136,10 @@
     <rect x="520" y="460" width="13" height="2" fill="#dce4dd" />
     <rect x="537" y="460" width="14" height="2" fill="#dce4dd" />
     <rect x="555" y="460" width="13" height="2" fill="#dce4dd" />
-    <text x="30" y="484" class="mono" font-size="12" fill="#495660" font-weight="400" text-anchor="start">Nov 25</text>
-    <text x="572" y="484" class="mono" font-size="12" fill="#495660" font-weight="400" text-anchor="end">Dec 25</text>
+    <text x="30" y="484" class="mono" font-size="12" fill="#495660" font-weight="400" text-anchor="start">Nov 26</text>
+    <text x="572" y="484" class="mono" font-size="12" fill="#495660" font-weight="400" text-anchor="end">Dec 26</text>
     <path d="M601.5 285L601.5 503" stroke="#d1d9e0"/>
-    <text x="630" y="343" class="mono" font-size="29" fill="#1f2328" font-weight="700" text-anchor="start">14</text>
+    <text x="630" y="343" class="mono" font-size="29" fill="#1f2328" font-weight="700" text-anchor="start">13</text>
     <text x="703" y="342" class="sans" font-size="14" fill="#495660" font-weight="400" text-anchor="start">contributions in 365 days</text>
     <text x="630" y="398" class="mono" font-size="29" fill="#1f2328" font-weight="700" text-anchor="start">0</text>
     <text x="703" y="397" class="sans" font-size="14" fill="#495660" font-weight="400" text-anchor="start">current streak, days</text>
@@ -166,7 +166,7 @@
     <text x="898" y="658" class="mono" font-size="13" fill="#1f2328" font-weight="400" text-anchor="end">0.2%</text>
     <path d="M0 679.5L928 679.5" stroke="#d1d9e0"/>
     <text x="30" y="703" class="mono" font-size="11" fill="#495660" font-weight="400" text-anchor="start">Source · Public GitHub data</text>
-    <text x="898" y="703" class="mono" font-size="11" fill="#495660" font-weight="400" text-anchor="end">2026-12-25</text>
+    <text x="898" y="703" class="mono" font-size="11" fill="#495660" font-weight="400" text-anchor="end">2026-12-26</text>
   </g>
   <rect x=".5" y=".5" width="927" height="717" rx="6.5" fill="none" stroke="#d1d9e0"/>
 </svg>
